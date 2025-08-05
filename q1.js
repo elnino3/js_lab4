@@ -9,7 +9,7 @@ console.log(typeof(num1));
 console.log(typeof(name));
 console.log(typeof(grade));
 console.log(typeof(suggestion));
-console.log(typeof(average)
+console.log(typeof(average));
 
 
 
